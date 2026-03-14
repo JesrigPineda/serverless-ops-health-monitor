@@ -1,0 +1,13 @@
+{
+  "name": "serverless-ops-health-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:functions": "npm --prefix functions run build",
+    "emulators": "npm run build:functions && firebase emulators:start --only functions,firestore",
+    "emulators:exec": "npm run build:functions && firebase emulators:exec --only functions,firestore"
+  },
+  "devDependencies": {
+    "firebase-tools": "^14.19.1"
+  }
+}
